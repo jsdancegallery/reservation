@@ -377,39 +377,33 @@
 <!-- TAB BAR -->
 <div class="tabs-bar">
   <div class="tabs-inner">
-    <button class="tab-btn active" data-tab="tab-plan">💎 點數方案</button>
-    <button class="tab-btn" data-tab="tab-mv" hidden>兒童MV專攻班</button>
+    <button class="tab-btn active" data-tab="tab-mv">兒童MV專攻班</button>
+    <button class="tab-btn" data-tab="tab-pilates">🧘 皮拉提斯器械床</button>
+    <button class="tab-btn" data-tab="tab-plan">💎 點數方案</button>
     <button class="tab-btn" data-tab="tab-summer" hidden>兒童MV夏令營</button>
     <button class="tab-btn" data-tab="tab-ballet" hidden>成人芭蕾</button>
     <button class="tab-btn" data-tab="tab-hiphop" hidden>🎤 Hip Hop Beginner</button>
-    <button class="tab-btn" data-tab="tab-pilates">🧘 皮拉提斯器械床</button>
   </div>
 </div>
 
 <!-- ══ PANEL: 兒童MV專攻班 ══ -->
-<div class="panel" id="tab-mv">
+<div class="panel active" id="tab-mv">
   <div class="page-wrap">
     <div class="course-hero mv-hero">
       <div class="hero-glow"></div><div class="hero-dots"></div>
       <div class="hero-content">
-        <div class="hero-badge">💃 2026 秋季班</div>
+        <div class="hero-badge">💃 2027 冬季班</div>
         <h1 class="hero-title">兒童MV<br>專攻班</h1>
-        <p class="hero-sub">詳細的舞步拆解、隊形變換、動作調整修正，讓孩子們在學習舞蹈的過程中認識自己、培養自信心。<br><br>
-          🎵 週一班曲目｜Kiikii－Pop Off Pop Off<br>
-          🎵 週三班曲目｜A2O Lite－Neon</p>
+        <p class="hero-sub">詳細的舞步拆解、隊形變換、動作調整修正，讓孩子們在學習舞蹈的過程中認識自己、培養自信心。</p>
       </div>
     </div>
     <div class="info-grid" style="grid-template-columns:repeat(6,1fr)">
-      <div class="info-card" style="grid-column:span 2"><div class="info-card-label">課程費用</div><div class="info-card-value big">NT&#36;2,700</div></div>
-      <div class="info-card" style="grid-column:span 2"><div class="info-card-label">課堂數</div><div class="info-card-value big">9 堂</div></div>
+      <div class="info-card" style="grid-column:span 2"><div class="info-card-label">課程費用</div><div class="info-card-value big">NT&#36;1,200</div></div>
+      <div class="info-card" style="grid-column:span 2"><div class="info-card-label">課堂數</div><div class="info-card-value big">4 堂</div></div>
       <div class="info-card" style="grid-column:span 2"><div class="info-card-label">上課時間</div><div class="info-card-value">18:00 – 19:00</div></div>
-      <div class="info-card" style="grid-column:span 3;border-left:3px solid var(--accent)">
-        <div class="info-card-label">🎵 週一班</div>
-        <div class="info-card-value" style="font-size:13px">零基礎兒童MV專攻班<br>2026/11/2 ~ 12/28<br>曲目：Kiikii－Pop Off Pop Off</div>
-      </div>
-      <div class="info-card" style="grid-column:span 3;border-left:3px solid #7a1f5a">
+      <div class="info-card" style="grid-column:span 6;border-left:3px solid #7a1f5a">
         <div class="info-card-label">🎵 週三班</div>
-        <div class="info-card-value" style="font-size:13px">兒童MV專攻班<br>2026/11/4 ~ 12/30<br>曲目：A2O Lite－Neon</div>
+        <div class="info-card-value" style="font-size:13px">兒童MV專攻班<br>2027/1/13 ~ 2/3（每週三，共 4 堂）</div>
       </div>
     </div>
     <div class="notice-box">
@@ -436,28 +430,14 @@
             <label class="field-label">選擇班別 <span class="req">*</span></label>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:4px">
               <label class="check-item" style="cursor:pointer">
-                <input type="radio" name="mv_class" value="週一班" required style="flex-shrink:0;width:18px;height:18px;cursor:pointer;accent-color:var(--accent)">
-                <div style="flex:1">
-                  <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px">
-                    <div>
-                      <span class="check-item-text"><strong>週一班｜零基礎兒童MV專攻班</strong></span>
-                      <div style="font-size:12px;color:var(--text-secondary);margin-top:3px">2026/11/2 ~ 12/28，共 9 堂，每週一 18:00–19:00</div>
-                      <div style="font-size:12px;color:var(--text-tertiary);margin-top:2px">🎵 Kiikii－Pop Off Pop Off</div>
-                    </div>
-                    <span style="font-size:16px;font-weight:700;color:var(--accent);white-space:nowrap">NT&#36;2,700</span>
-                  </div>
-                </div>
-              </label>
-              <label class="check-item" style="cursor:pointer">
-                <input type="radio" name="mv_class" value="週三班" required style="flex-shrink:0;width:18px;height:18px;cursor:pointer;accent-color:var(--accent)">
+                <input type="radio" name="mv_class" value="週三班" required checked style="flex-shrink:0;width:18px;height:18px;cursor:pointer;accent-color:var(--accent)">
                 <div style="flex:1">
                   <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px">
                     <div>
                       <span class="check-item-text"><strong>週三班｜兒童MV專攻班</strong></span>
-                      <div style="font-size:12px;color:var(--text-secondary);margin-top:3px">2026/11/4 ~ 12/30，共 9 堂，每週三 18:00–19:00</div>
-                      <div style="font-size:12px;color:var(--text-tertiary);margin-top:2px">🎵 A2O Lite－Neon</div>
+                      <div style="font-size:12px;color:var(--text-secondary);margin-top:3px">2027/1/13 ~ 2/3，共 4 堂，每週三 18:00–19:00</div>
                     </div>
-                    <span style="font-size:16px;font-weight:700;color:var(--accent);white-space:nowrap">NT&#36;2,700</span>
+                    <span style="font-size:16px;font-weight:700;color:var(--accent);white-space:nowrap">NT&#36;1,200</span>
                   </div>
                 </div>
               </label>
@@ -857,7 +837,7 @@
 </div>
 
 <!-- ══ PANEL: 點數方案 ══ -->
-<div class="panel active" id="tab-plan">
+<div class="panel" id="tab-plan">
   <div class="page-wrap">
 
     <!-- HERO -->
@@ -1184,7 +1164,7 @@
     const payload = {
       timestamp: new Date().toLocaleString('sv-SE', { timeZone: 'Asia/Taipei' }).replace('T', ' '),
       course: courseLabel,
-      price: '2700',
+      price: '1200',
       parent_name:  form.parent_name?.value.trim() || '',
       student_name: form.student_name?.value.trim() || '',
       phone:        form.phone.value.trim(),
